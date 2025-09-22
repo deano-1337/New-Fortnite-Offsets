@@ -1,3 +1,4 @@
+
 inline namespace FortniteOffsets {
     namespace Globals {
         inline uintptr_t AActors = 0x208; // AActors (Dumped With UDMANS Offset Dumper)
@@ -322,7 +323,7 @@ inline namespace FortniteOffsets {
         inline uintptr_t RelativeRotation = 0x158; // USceneComponent::RelativeRotation (Dumped With UDMANS Offset Dumper)
         inline uintptr_t RelativeScale3D = 0x170; // USceneComponent::RelativeScale3D (Dumped With UDMANS Offset Dumper)
         inline uintptr_t bAbsoluteLocation = 0x1A0; // USceneComponent::bAbsoluteLocation ( BitField Index -> 2 ) (Dumped With UDMANS Offset Dumper)
-        inline uintptr_t bComponentToWorldUpdated = 0x1A0; // USceneComponent::bComponentToWorldUpdated ( BitField Index -> 0 ) (Dumped With UDMANS Offset Dumper)
+        inline uintptr_t bComponentToWorldUpdated = 0x1E0; // USceneComponent::bComponentToWorldUpdated ( BitField Index -> 0 ) (Dumped With UDMANS Offset Dumper)
     }
 
     namespace USkeletalMeshComponent {
